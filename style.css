@@ -1,0 +1,31 @@
+body{
+    background-color: black;
+    font-family: arial;
+}
+h1{
+    color: white;
+}
+.move-icon{
+    height: 50px;
+    width: 50px;
+    background-color: transparent;   
+}
+.move-button{
+    height: 120px;
+    width: 120px;
+    background-color: black;
+    border: 3px solid white;
+    cursor: pointer;
+    margin: 5px;
+    border-radius: 60px;
+}
+.reset-button{
+    padding: 10px 20px;
+}
+.js-result{
+    font-size: 30px;
+    font-weight: bold;
+}
+p{
+    color: white;
+}

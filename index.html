@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>The Rock paper scissors</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js"></script>
+    </head>
+    <body>
+        <h1 >Rock Paper Scissors</h1>
+        <!--ROCK BUTTON-->
+        <button class="move-button" onclick="
+        const computermove = computerMove();
+         playerMove('Rock',computermove);
+         upscore();"
+        ><img class="move-icon" src="photos/rock-emoji.png" alt=""></button>
+        <!--PAPER BUTTON-->
+        <button class="move-button" class="paper-button" onclick="
+        computermove = computerMove();
+        playerMove('Paper',computermove);
+        upscore();"
+        ><img  class="move-icon" src="photos/paper-emoji.png" alt=""></button>
+        <!--SCISSORS BUTTON-->
+       <button class="move-button" onclick="
+       computermove = computerMove();
+       playerMove('Scissors',computermove);
+       upscore();"><img class="move-icon" src="photos/scissors-emoji.png" alt=""></button> 
+       <p class="js-result"></p>
+       <p class="js-moves"></p>
+       <p class="score"></p>
+       <button class="reset-button" onclick="
+       reset();
+       ">Reset Score</button>
+    </body>
+</html>
