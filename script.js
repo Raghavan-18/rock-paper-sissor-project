@@ -69,8 +69,8 @@
         document.querySelector('.js-result')
         .innerHTML=`You ${result}`;
         document.querySelector('.js-moves')
-        .innerHTML= `You <img class="move-icon" src="photos/${playermove}-emoji.png" alt="">  vs 
-              <img class="move-icon" src="photos/${computermove}-emoji.png" alt=""> Computer `;
+        .innerHTML= `You <img class="move-icon" src="photos/${playermove.toLowerCase()}-emoji.png" alt="">
+        vs <img class="move-icon" src="photos/${computermove.toLowerCase()}-emoji.png" alt="">Computer`;
        }
        function upscore(){
         document.querySelector('.score')
